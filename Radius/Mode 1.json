@@ -1,0 +1,30 @@
+{
+  "Radius-1": {
+    "value": 0,
+    "type": "number"
+  },
+  "Radius-2": {
+    "value": 2,
+    "type": "number"
+  },
+  "Radius-3": {
+    "value": 4,
+    "type": "number"
+  },
+  "Radius-4": {
+    "value": 8,
+    "type": "number"
+  },
+  "Radius-6": {
+    "value": 16,
+    "type": "number"
+  },
+  "Radius-5": {
+    "value": 12,
+    "type": "number"
+  },
+  "Radius-1000": {
+    "value": 1000,
+    "type": "number"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "Font": {
+    "Family": {
+      "Montserrat": {
+        "value": "Montserrat",
+        "type": "text"
+      },
+      "Karla": {
+        "value": "karla",
+        "type": "text"
+      }
+    },
+    "Weight": {
+      "Semibold": {
+        "value": "Semibold",
+        "type": "text"
+      },
+      "Bold": {
+        "value": "Bold",
+        "type": "text"
+      },
+      "Medium": {
+        "value": "Medium",
+        "type": "text"
+      }
+    },
+    "Size": {
+      "Number": {
+        "value": 16,
+        "type": "number"
+      }
+    },
+    "Line Height": {
+      "Line Height h5": {
+        "value": 28,
+        "type": "number"
+      }
+    },
+    "Letter Spacing": {
+      "Letter Spacing h5": {
+        "value": 0,
+        "type": "number"
+      }
+    }
+  }
+}
